@@ -18,13 +18,21 @@ build/
 .DS_Store
 
 # Training / inference outputs (large; regenerate with train/val/evaluate)
-runs/
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/train2/
+runs/detect/train2/*
+!runs/detect/train2/weights/
+runs/detect/train2/weights/*
+!runs/detect/train2/weights/best.pt
 
 # Videos and large assets (GitHub size limits; keep repo under 100MB)
 videos/
 *.mp4
 *.mov
-*.pt
+# Only commit .pt and .mlpackage under 15MB (remove blanket ignore; add small ones explicitly)
+# *.pt not ignored so yolov8n.pt and runs/detect/train2/weights/best.pt can be included
 
 # Training data (large; use CVAT + split_dataset.py locally)
 golfball_training_data/
