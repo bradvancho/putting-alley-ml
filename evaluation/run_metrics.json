@@ -1,0 +1,74 @@
+[
+  {
+    "model": "runs/detect/train2/weights/best.pt",
+    "video": "ShortVersion.mp4",
+    "total_frames": 617,
+    "frames_with_ball": 617,
+    "detection_rate_pct": 100.0,
+    "avg_confidence": 0.895,
+    "min_confidence": 0.58,
+    "max_confidence": 0.959,
+    "num_track_ids": 2,
+    "total_ball_detections": 617
+  },
+  {
+    "model": "yolov8n.pt",
+    "video": "ShortVersion.mp4",
+    "total_frames": 617,
+    "frames_with_ball": 21,
+    "detection_rate_pct": 3.4,
+    "avg_confidence": 0.356,
+    "min_confidence": 0.101,
+    "max_confidence": 0.684,
+    "num_track_ids": 2,
+    "total_ball_detections": 21
+  },
+  {
+    "model": "yolov8n.pt",
+    "video": "PuttingAlleyAITest1.mp4",
+    "total_frames": 5246,
+    "frames_with_ball": 128,
+    "detection_rate_pct": 2.4,
+    "avg_confidence": 0.321,
+    "min_confidence": 0.101,
+    "max_confidence": 0.713,
+    "num_track_ids": 20,
+    "total_ball_detections": 128
+  },
+  {
+    "model": "yolov8n.pt",
+    "video": "PuttingAlleyAITest1.mp4",
+    "total_frames": 5246,
+    "frames_with_ball": 128,
+    "detection_rate_pct": 2.4,
+    "avg_confidence": 0.321,
+    "min_confidence": 0.101,
+    "max_confidence": 0.713,
+    "num_track_ids": 20,
+    "total_ball_detections": 128
+  },
+  {
+    "model": "runs/detect/train2/weights/best.pt",
+    "video": "PuttingAlleyAITest1.mp4",
+    "total_frames": 5246,
+    "frames_with_ball": 5240,
+    "detection_rate_pct": 99.9,
+    "avg_confidence": 0.858,
+    "min_confidence": 0.104,
+    "max_confidence": 0.959,
+    "num_track_ids": 12,
+    "total_ball_detections": 5250
+  },
+  {
+    "model": "runs/detect/train2/weights/best.pt",
+    "video": "PuttingAlleyAITest1.mp4",
+    "total_frames": 5246,
+    "frames_with_ball": 5240,
+    "detection_rate_pct": 99.9,
+    "avg_confidence": 0.858,
+    "min_confidence": 0.104,
+    "max_confidence": 0.959,
+    "num_track_ids": 12,
+    "total_ball_detections": 5250
+  }
+]

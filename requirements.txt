@@ -1,0 +1,6 @@
+# YOLO tracking + video I/O (independent of iOS/Xcode)
+# Python 3.8–3.12 recommended
+
+numpy<2   # required for current torch/ultralytics builds
+ultralytics>=8.0.0
+opencv-python>=4.8.0,<4.10   # compatible with numpy<2

@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Training / inference outputs (large; regenerate with train/val/evaluate)
+runs/
+
+# Videos and large assets (GitHub size limits; keep repo under 100MB)
+videos/
+*.mp4
+*.mov
+*.pt
+
+# Training data (large; use CVAT + split_dataset.py locally)
+golfball_training_data/
