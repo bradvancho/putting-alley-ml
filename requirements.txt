@@ -4,3 +4,4 @@
 numpy<2   # required for current torch/ultralytics builds
 ultralytics>=8.0.0
 opencv-python>=4.8.0,<4.10   # compatible with numpy<2
+coremltools>=7.0             # ios/verify_coreml_vs_pt.py — read .mlpackage vs .pt

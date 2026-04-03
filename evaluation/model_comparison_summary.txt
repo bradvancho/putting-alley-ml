@@ -1,0 +1,21 @@
+Model comparison (latest run per model per video)
+========================================================================
+
+Video: PuttingAlleyAITest1.mp4
+  train2 (prior, short data):  det_rate=99.9%  avg_conf=0.858  track_ids=12
+  train_long_video1 (long data):  det_rate=99.9%  avg_conf=0.594  track_ids=12
+  yolov8n (COCO baseline):  det_rate=2.4%  avg_conf=0.321  track_ids=20
+
+Video: PuttingAlleyAITest2.mp4
+  train2 (prior, short data):  det_rate=95.3%  avg_conf=0.637  track_ids=48
+  train_long_video1 (long data):  det_rate=56.9%  avg_conf=0.3  track_ids=56
+  yolov8n (COCO baseline):  det_rate=0.0%  avg_conf=0.0  track_ids=0
+
+Video: ShortVersion.mp4
+  train2 (prior, short data):  det_rate=100.0%  avg_conf=0.895  track_ids=2
+  train_long_video1 (long data):  det_rate=100.0%  avg_conf=0.469  track_ids=1
+  yolov8n (COCO baseline):  det_rate=3.4%  avg_conf=0.356  track_ids=2
+
+Higher detection rate + avg_confidence on your test clips usually means a better on-video model. Compare train_long_video1 vs train2 to judge the new training.
+
+Re-run after new evaluations:  python evaluation/print_comparison.py

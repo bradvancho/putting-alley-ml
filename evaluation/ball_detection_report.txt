@@ -1,0 +1,48 @@
+Golf ball detection evaluation
+============================================================
+Model: runs/detect/runs/detect/train_long_video1/weights/best.pt
+Videos evaluated: 3 files
+
+Video: PuttingAlleyAITest1.mp4
+  Frames: 5246 total, 5243 with ball detected
+  Detection rate: 99.9%
+  Confidence (when detected): avg=0.594 min=0.1 max=0.959
+  Distinct track IDs: 12 (lower = more stable tracking)
+  ---
+  Comparison (all models on this video, latest run per model):
+    train2/weights/best.pt:  det_rate=99.9%  avg_conf=0.858  track_ids=12
+    train_long_video1/weights/best.pt (current):  det_rate=99.9%  avg_conf=0.594  track_ids=12
+    yolov8n.pt:  det_rate=2.4%  avg_conf=0.321  track_ids=20
+
+Video: PuttingAlleyAITest2.mp4
+  Frames: 5182 total, 2949 with ball detected
+  Detection rate: 56.9%
+  Confidence (when detected): avg=0.3 min=0.1 max=0.833
+  Distinct track IDs: 56 (lower = more stable tracking)
+  ---
+  Comparison (all models on this video, latest run per model):
+    train_long_video1/weights/best.pt (current):  det_rate=56.9%  avg_conf=0.3  track_ids=56
+
+Video: ShortVersion.mp4
+  Frames: 617 total, 617 with ball detected
+  Detection rate: 100.0%
+  Confidence (when detected): avg=0.469 min=0.1 max=0.949
+  Distinct track IDs: 1 (lower = more stable tracking)
+  ---
+  Comparison (all models on this video, latest run per model):
+    train2/weights/best.pt:  det_rate=100.0%  avg_conf=0.895  track_ids=2
+    train_long_video1/weights/best.pt (current):  det_rate=100.0%  avg_conf=0.469  track_ids=1
+    yolov8n.pt:  det_rate=3.4%  avg_conf=0.356  track_ids=2
+
+Model summary (all models in run history, sorted by avg detection rate):
+------------------------------------------------------------
+  train2/weights/best.pt:  avg_det_rate=99.9%  avg_conf=0.87  videos=2
+  train_long_video1/weights/best.pt:  avg_det_rate=91.3%  avg_conf=0.485  videos=3
+  yolov8n.pt:  avg_det_rate=2.7%  avg_conf=0.333  videos=2
+
+How to interpret:
+  - High detection rate + high confidence = model sees the ball most of the time.
+  - Low detection rate or low confidence = ball often missed or uncertain.
+  - Many track IDs for one ball = ID switches; one ID per stroke is ideal.
+  - Use --save to write annotated videos and visually verify boxes on the ball.
+  - Run history: evaluation/run_metrics.json. Use the model summary above to pick the best model for your iOS app.

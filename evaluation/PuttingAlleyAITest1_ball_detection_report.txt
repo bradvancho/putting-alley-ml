@@ -1,20 +1,22 @@
 Golf ball detection evaluation
 ============================================================
-Model: runs/detect/train2/weights/best.pt
+Model: runs/detect/runs/detect/train_long_video1/weights/best.pt
 Video evaluated: PuttingAlleyAITest1.mp4 only
 
 Video: PuttingAlleyAITest1.mp4
-  Frames: 5246 total, 5240 with ball detected
+  Frames: 5246 total, 5243 with ball detected
   Detection rate: 99.9%
-  Confidence (when detected): avg=0.858 min=0.104 max=0.959
+  Confidence (when detected): avg=0.594 min=0.1 max=0.959
   Distinct track IDs: 12 (lower = more stable tracking)
   ---
   Comparison (all models on this video, latest run per model):
-    train2/weights/best.pt (current):  det_rate=99.9%  avg_conf=0.858  track_ids=12
+    train2/weights/best.pt:  det_rate=99.9%  avg_conf=0.858  track_ids=12
+    train_long_video1/weights/best.pt (current):  det_rate=99.9%  avg_conf=0.594  track_ids=12
     yolov8n.pt:  det_rate=2.4%  avg_conf=0.321  track_ids=20
 
 Model summary (all models in run history, sorted by avg detection rate):
 ------------------------------------------------------------
+  train_long_video1/weights/best.pt:  avg_det_rate=100.0%  avg_conf=0.531  videos=2
   train2/weights/best.pt:  avg_det_rate=99.9%  avg_conf=0.87  videos=2
   yolov8n.pt:  avg_det_rate=2.7%  avg_conf=0.333  videos=2
 

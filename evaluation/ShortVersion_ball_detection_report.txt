@@ -1,22 +1,24 @@
 Golf ball detection evaluation
 ============================================================
-Model: yolov8n.pt
+Model: runs/detect/runs/detect/train_long_video1/weights/best.pt
 Video evaluated: ShortVersion.mp4 only
 
 Video: ShortVersion.mp4
-  Frames: 617 total, 21 with ball detected
-  Detection rate: 3.4%
-  Confidence (when detected): avg=0.356 min=0.101 max=0.684
-  Distinct track IDs: 2 (lower = more stable tracking)
+  Frames: 617 total, 617 with ball detected
+  Detection rate: 100.0%
+  Confidence (when detected): avg=0.469 min=0.1 max=0.949
+  Distinct track IDs: 1 (lower = more stable tracking)
   ---
   Comparison (all models on this video, latest run per model):
     train2/weights/best.pt:  det_rate=100.0%  avg_conf=0.895  track_ids=2
-    yolov8n.pt (current):  det_rate=3.4%  avg_conf=0.356  track_ids=2
+    train_long_video1/weights/best.pt (current):  det_rate=100.0%  avg_conf=0.469  track_ids=1
+    yolov8n.pt:  det_rate=3.4%  avg_conf=0.356  track_ids=2
 
 Model summary (all models in run history, sorted by avg detection rate):
 ------------------------------------------------------------
-  train2/weights/best.pt:  avg_det_rate=100.0%  avg_conf=0.895  videos=1
-  yolov8n.pt:  avg_det_rate=3.4%  avg_conf=0.356  videos=1
+  train_long_video1/weights/best.pt:  avg_det_rate=100.0%  avg_conf=0.469  videos=1
+  train2/weights/best.pt:  avg_det_rate=99.9%  avg_conf=0.87  videos=2
+  yolov8n.pt:  avg_det_rate=2.7%  avg_conf=0.333  videos=2
 
 How to interpret:
   - High detection rate + high confidence = model sees the ball most of the time.
